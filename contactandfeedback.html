@@ -1,0 +1,129 @@
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Feedback</title>
+  <link rel="stylesheet" href="feed.css" />
+  
+    <a href="index.html">index</a>
+    <a href="clothing.html">clothing</a>
+    <a href="musicanddance.html">musicanddance</a>
+    
+</head>
+  <style>
+    :root {
+      --primary-color: #007bff;
+      --background: #f9f9f9;
+      --form-bg: #fff;
+      --text-color: #333;
+      --border-color: #ccc;
+      --hover-color: #0056b3;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--background);
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background-color: var(--form-bg);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--primary-color);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin: 0.5rem 0 0.2rem;
+      font-weight: 500;
+    }
+
+    input, select, textarea {
+      padding: 0.6rem;
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      font-size: 1rem;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: var(--primary-color);
+      box-shadow: 0 0 4px rgba(0,123,255,0.3);
+    }
+
+    input:hover, textarea:hover, select:hover {
+      border-color: var(--hover-color);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    button {
+      margin-top: 1rem;
+      padding: 0.7rem;
+      background-color: var(--primary-color);
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: var(--hover-color);
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .container {
+        margin: 1rem;
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Contact & Feedback</h2>
+    <form action="#" method="POST">
+      <label for="name">Name *</label>
+      <input type="text" id="name" name="name" required placeholder="Your Name" />
+
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required placeholder="you@example.com" />
+
+      <label for="topic">Topic of Interest *</label>
+      <select id="topic" name="topic" required>
+        <option value="" disabled selected>Select a topic</option>
+        <option value="Clothing">Traditonal clothing</option>
+        <option value="Music and dances">Music and dances</option>
+        <option value="Arts and Crafts">Arts and Crafts</option>
+      </select>
+
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" required placeholder="Write your message here..."></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+</body>
+</html>
